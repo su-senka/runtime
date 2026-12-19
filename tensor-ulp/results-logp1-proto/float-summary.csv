@@ -1,0 +1,3 @@
+impl,func,inputs_finite_compared,special_ok,special_wrong,max_ulp,argmax,p99_ulp_le,p999_ulp_le,share_gt_1ulp,share_gt_4ulp,max_ulp_in_[-1;1)
+TableFree-Vector128,LogP1Proto,3204448256,1073741826,0,0.5,7.152559E-07,0.5,0.5,0,0,0.5
+AOCL-scalar-port,LogP1Proto,3204448256,1073741826,0,0.5,7.152559E-07,0.5,0.5,0,0,0.5

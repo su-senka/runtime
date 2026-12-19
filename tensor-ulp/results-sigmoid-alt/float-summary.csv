@@ -1,0 +1,5 @@
+impl,func,inputs_finite_compared,special_ok,special_wrong,max_ulp,argmax,p99_ulp_le,p999_ulp_le,share_gt_1ulp,share_gt_4ulp,max_ulp_in_[-1;1)
+TensorPrimitives,Sigmoid,4278190082,0,0,2.09715E+06,-88.72284,1.5,3,0.01832,0.0004035,2.63235
+scalar,Sigmoid,4278190082,0,0,2.09715E+06,-88.72284,1.5,2,0.01201,0.0004035,2.00398
+TensorPrimitives,SigmoidAlt,4278190082,0,0,3.63978,-5.5427856,3,3,0.06243,0,2.15411
+scalar,SigmoidAlt,4278190082,0,0,2.09715E+06,-88.72284,1.5,2,0.01201,0.0004035,2.00398

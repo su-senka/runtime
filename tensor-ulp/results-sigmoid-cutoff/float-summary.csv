@@ -1,0 +1,13 @@
+impl,func,inputs_finite_compared,special_ok,special_wrong,max_ulp,argmax,p99_ulp_le,p999_ulp_le,share_gt_1ulp,share_gt_4ulp,max_ulp_in_[-1;1)
+TensorPrimitives,Sigmoid,4278190082,0,0,2.09715E+06,-88.72284,1.5,3,0.01832,0.0004035,2.63235
+scalar,Sigmoid,4278190082,0,0,2.09715E+06,-88.72284,1.5,2,0.01201,0.0004035,2.00398
+TensorPrimitives-cutoff,SigmoidCutM17,4278190082,0,0,3.69428,-16.640148,1.5,3,0.01779,0,2.63235
+scalar-cutoff,SigmoidCutM17,4278190082,0,0,2.48074,-16.635704,1.5,2,0.01146,0,2.00398
+TensorPrimitives-cutoff,SigmoidCutM40,4278190082,0,0,3.69428,-16.640148,1.5,3,0.01783,0,2.63235
+scalar-cutoff,SigmoidCutM40,4278190082,0,0,2.48074,-16.635704,1.5,2,0.01152,0,2.00398
+TensorPrimitives-cutoff,SigmoidCutM80,4278190082,0,0,3.69428,-16.640148,1.5,3,0.01786,0,2.63235
+scalar-cutoff,SigmoidCutM80,4278190082,0,0,2.48074,-16.635704,1.5,2,0.01156,0,2.00398
+TensorPrimitives-cutoff,SigmoidCutM85,4278190082,0,0,3.69428,-16.640148,1.5,3,0.01787,0,2.63235
+scalar-cutoff,SigmoidCutM85,4278190082,0,0,2.48074,-16.635704,1.5,2,0.01156,0,2.00398
+TensorPrimitives-cutoff,SigmoidCutM88,4278190082,0,0,3.69428,-16.640148,1.5,3,0.01787,0,2.63235
+scalar-cutoff,SigmoidCutM88,4278190082,0,0,2.48074,-16.635704,1.5,2,0.01156,0,2.00398
